@@ -23,7 +23,7 @@
   </tr>
   <tr>
     <td width="200"><b>NLP and LLMs</b></td>
-    <td width="646"><kbd><img src="https://cdn.simpleicons.org/huggingface" width="16" height="16" align="absmiddle" alt="" />&nbsp; Hugging Face Transformers</kbd> <kbd><img src="assets/llm-api.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; LLM APIs</kbd> <kbd><img src="https://cdn.simpleicons.org/langgraph/1f2328/f0f6fc" width="16" height="16" align="absmiddle" alt="" />&nbsp; LangGraph</kbd> <kbd><img src="https://cdn.simpleicons.org/modelcontextprotocol/1f2328/f0f6fc" width="16" height="16" align="absmiddle" alt="" />&nbsp; MCP</kbd> <kbd><img src="assets/rag.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; hybrid RAG</kbd></td>
+    <td width="646"><kbd><img src="https://cdn.simpleicons.org/huggingface" width="16" height="16" align="absmiddle" alt="" />&nbsp; Hugging Face Transformers</kbd> <kbd><img src="assets/llm-api.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; LLM APIs</kbd> <kbd><img src="https://cdn.simpleicons.org/langgraph/1f2328/f0f6fc" width="16" height="16" align="absmiddle" alt="" />&nbsp; LangGraph</kbd> <kbd><img src="https://cdn.simpleicons.org/modelcontextprotocol/1f2328/f0f6fc" width="16" height="16" align="absmiddle" alt="" />&nbsp; MCP</kbd> <kbd><img src="assets/rag.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp; Hybrid RAG</kbd></td>
   </tr>
   <tr>
     <td width="200"><b>Backend and data</b></td>
